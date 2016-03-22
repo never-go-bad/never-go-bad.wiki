@@ -28,8 +28,8 @@ Notification
 
 
 
-Gone, Trash -> Eaten, Wasted
-pacman icon 
+(Done) Gone, Trash -> Eaten, Wasted
+(Done) pacman icon 
 
 food list
 send notification when food item is added/removed 
