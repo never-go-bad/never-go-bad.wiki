@@ -31,8 +31,11 @@ Notification
 Gone, Trash -> Eaten, Wasted
 pacman icon 
 
+food list
+send notification when food item is added/removed 
+
 Recipe page -- 
-redo search in viewWillAppear()  
+viewWillAppear(), redo search using notification service  
 
 
 
