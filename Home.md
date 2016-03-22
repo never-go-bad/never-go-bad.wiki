@@ -39,3 +39,5 @@ viewWillAppear(), redo search using notification service
 
 
 
+food list
+tap -> show context menu 
