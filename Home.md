@@ -16,3 +16,8 @@ Settings page
 - dietary
 - no selected cell color
 - checkbox 
+
+
+
+
+Gone, Trash -> Eaten, Wasted
