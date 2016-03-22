@@ -16,8 +16,23 @@ Settings page
 - dietary
 - no selected cell color
 - checkbox 
+- Diertary restrictions - dont filter results when all turned off
+
+
+
+Notification
+- go to recipe / food list
+
+
 
 
 
 
 Gone, Trash -> Eaten, Wasted
+pacman icon 
+
+Recipe page -- 
+redo search in viewWillAppear()  
+
+
+
