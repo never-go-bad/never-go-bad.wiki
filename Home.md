@@ -32,10 +32,10 @@ Notification
 (Done) pacman icon 
 
 food list
-send notification when food item is added/removed 
+- (Done) send notification when food item is added/removed 
 
-Recipe page -- 
-viewWillAppear(), redo search using notification service  
+Recipe page
+- (Done) viewWillAppear(), redo search using notification service  
 
 
 
