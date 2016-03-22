@@ -7,7 +7,7 @@ last fixes
 
 - (Done) nav bar color
 - (Done) foodsearchVC -- last cell not selectable
-- foodlistVC -- dismissing keyboard/pickerview when tapped on cell
+- (Done) foodlistVC -- dismissing keyboard/pickerview when tapped on cell
 
 
 
